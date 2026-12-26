@@ -1,0 +1,9 @@
+.env
+.env.local
+backend/WorkforceRoster.Api/bin/
+backend/WorkforceRoster.Api/obj/
+backend/WorkforceRoster.Api/appsettings.*.local.json
+frontend/workforce-roster-web/node_modules/
+frontend/workforce-roster-web/.next/
+frontend/workforce-roster-web/.env.local
+frontend/workforce-roster-web/cve-report.json

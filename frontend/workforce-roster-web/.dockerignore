@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.git/
+.gitignore
+cve-report.json
+.env
+.env*.local
+npm-debug.log*
+*.log
