@@ -15,7 +15,7 @@
 
 <br />
 
-<img src="docs/screenshots/02-roster-matrix.png" alt="Workforce Roster Matrix — CP-SAT Auto-Scheduled Shifts and Live Coverage Footer" width="100%" />
+<img src="docs/assets/social-preview.jpg" alt="Workforce Roster — Automated Nurse Scheduling Platform" width="100%" />
 
 </div>
 
